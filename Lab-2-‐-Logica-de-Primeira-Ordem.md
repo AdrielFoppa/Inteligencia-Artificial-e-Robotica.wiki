@@ -6,7 +6,7 @@
 
 Neste relatório, demonstramos como o Prolog pode ser utilizado para analisar relações familiares, a partir de uma lógica de primeira ordem. Definindo fatos (pai, mãe, irmãos) e regras (avô, primo, tia, ascendentes, descendentes), o Prolog é capaz de inferir parentescos de forma automatizada e responder a consultas específicas.
 
-Pontos Principais  
+## Pontos Principais  
  - Clareza na Definição de Fatos: Garantir que todos os relacionamentos básicos estejam corretamente declarados.  
  - Regras Bem Estruturadas: As regras devem refletir a lógica correta das relações de parentesco.  
  - Testes e Validações: A cada consulta, verificar se o resultado está coerente com a árvore genealógica real.  
