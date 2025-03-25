@@ -68,6 +68,15 @@
 **Menor erro**:  3853.5422  
 **iteracoes**: 3000  
 **hidden_layer_sizes**: 1000,1000,1000  
+![image](https://github.com/user-attachments/assets/dc25ab10-d4e0-4377-977d-6c295737cf54)  
+**Média**:  3300.1325  
+**Desvio Padrão**:  131.6697  
+**Menor erro**:  3147.4131  
+**iteracoes**:  500   
+**hidden_layer_sizes**: 900,900,900,900,900   
+## Observamos que o resultado que gerou o menor erro foi: 1000  iterações e seis hidden layers com 500 neuronios cada  
+
+
 
 
 
